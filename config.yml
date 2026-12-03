@@ -1,0 +1,107 @@
+baseURL: "https://hecro459.github.io/"
+title: Hector Rodriguez-Deniz
+theme: PaperMod
+
+enableInlineShortcodes: true
+enableRobotsTXT: true
+pagination:
+  pagerSize: 20
+
+services:
+    googleAnalytics:
+        id: G-ENFQX7T6Q4
+
+privacy:
+    googleAnalytics:
+        respectDoNotTrack: true
+
+taxonomies:
+    tag: tags
+
+menu:
+    main:
+        - name: Software
+          url: https://github.com/hecro459
+          weight: 1
+        - name: CV
+          url: hector-rodriguez-deniz-cv.pdf
+          weight: 2
+
+params:
+    description: "Hector Rodriguez-Deniz is a researcher in probabilistic machine learning, statistics, and causal inference."
+    author: Hector Rodriguez-Deniz
+    DateFormat: January 2006
+    defaultTheme: light
+    hideFooter: false
+    disableThemeToggle: true
+    ShowShareButtons: false
+    ShowReadingTime: false
+    disableSpecial1stPost: true
+    disableAnchoredHeadings: true
+    ShowPostNavLinks: false
+    ShowBreadCrumbs: false
+    ShowCodeCopyButtons: true
+    ShowAllPagesInArchive: false
+    MainSections: []
+    ShowToc: false
+    disableScrollToTop: true
+    TocOpen: true
+    ShowWordCount: false
+    UseHugoToc: true
+    comments: false
+    math: true
+    profileMode:
+          enabled: true
+          title: "**Hector** Rodriguez-Deniz"
+          subtitle: |
+            I am a postdoctoral researcher at [Chalmers University of Technology](https://www.chalmers.se/en/departments/cse/our-research/data-science-and-ai/), working with [Fredrik Johansson](https://www.fredjo.com/). My current research lies at the intersection of probabilistic machine learning and causal inference, with a focus on methods for counterfactual estimation with structured data. I also enjoy developing Bayesian models for forecasting in complex systems, such as transportation networks. My work is supported by the Knut and Alice Wallenberg Foundation through the [WASP](https://wasp-sweden.org/) program.
+
+            Previously, I was a postdoctoral research fellow at [Columbia University](https://datascience.columbia.edu/), working with [David Blei](https://www.cs.columbia.edu/~blei/). I received my PhD in Statistics from [Linköping University](https://liu.se/en/organisation/liu/ida/stima) in 2023 under the supervision of [Mattias Villani](https://mattiasvillani.com/).
+          imageUrl: images/portrait.jpg
+          imageWidth: 280
+          imageHeight: 280
+          buttons:
+              - name: Publications
+                url: https://scholar.google.com/citations?hl=en&user=BMfYWs4AAAAJ&view_op=list_works&sortby=pubdate
+              - name: CV
+                url: hector-rodriguez-deniz-cv.pdf
+
+    socialIcons:
+        - name: Email
+          url: mailto:hector.rodriguez.deniz@gmail.com
+        - name: Google Scholar
+          url: https://scholar.google.com/citations?hl=en&user=BMfYWs4AAAAJ&view_op=list_works&sortby=pubdate
+        - name: ORCID
+          url: https://orcid.org/0000-0001-9025-6701
+        - name: GitHub
+          url: https://github.com/hecro459
+        - name: LinkedIn
+          url: https://www.linkedin.com/in/hrdeniz
+        - name: CV
+          url: hector-rodriguez-deniz-cv.pdf
+
+    assets:
+        disableScrollBarStyle: true
+        favicon: favicon-h-blue.ico
+        favicon16x16: favicon-h-blue-16x16.png
+        favicon32x32: favicon-h-blue-32x32.png
+        apple_touch_icon: apple-touch-icon-h-blue-transparent.png
+    cover:
+        hiddenInList: false
+        hiddenInSingle: true
+    label:
+      text: Hector Rodriguez-Deniz
+      icon: favicon-h-blue.ico
+      iconHeight: 18
+
+markup:
+    goldmark:
+        renderer:
+            unsafe: true
+    highlight:
+        guessSyntax: true
+        style: autumn 
+    tableOfContents:
+        endLevel: 2
+        ordered: false
+        startLevel: 2
